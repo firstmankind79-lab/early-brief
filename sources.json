@@ -1,0 +1,24 @@
+{
+  "_설명": "모을 곳 목록입니다. 빼고 싶은 곳은 \"on\": false 로 바꾸세요. 분야(cat): ai, tool, econ, estate, policy, security",
+  "sources": [
+    {"name": "OpenAI", "cat": "ai", "type": "rss", "url": "https://openai.com/news/rss.xml", "on": true},
+    {"name": "Google AI", "cat": "ai", "type": "rss", "url": "https://blog.google/technology/ai/rss/", "on": true},
+    {"name": "Google DeepMind", "cat": "ai", "type": "rss", "url": "https://deepmind.google/blog/rss.xml", "on": true},
+    {"name": "Hugging Face", "cat": "ai", "type": "rss", "url": "https://huggingface.co/blog/feed.xml", "on": true},
+    {"name": "AI타임스", "cat": "ai", "type": "rss", "url": "https://www.aitimes.com/rss/allArticle.xml", "on": true},
+    {"name": "GeekNews", "cat": "tool", "type": "rss", "url": "https://news.hada.io/rss/news", "on": true},
+    {"name": "Product Hunt", "cat": "tool", "type": "rss", "url": "https://www.producthunt.com/feed", "on": true},
+    {"name": "해커뉴스 첫 화면", "cat": "tool", "type": "hn", "url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=30", "on": true},
+    {"name": "해커뉴스 직접 만든 것", "cat": "tool", "type": "hn", "url": "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&numericFilters=points>15&hitsPerPage=25", "on": true},
+    {"name": "GitHub 새로 뜨는 저장소", "cat": "tool", "type": "github", "url": "https://api.github.com/search/repositories", "on": true},
+    {"name": "연합뉴스 경제", "cat": "econ", "type": "rss", "url": "https://www.yna.co.kr/rss/economy.xml", "on": true},
+    {"name": "한국경제 IT", "cat": "tool", "type": "rss", "url": "https://www.hankyung.com/feed/it", "on": true},
+    {"name": "한국경제 경제", "cat": "econ", "type": "rss", "url": "https://www.hankyung.com/feed/economy", "on": true},
+    {"name": "한국경제 부동산", "cat": "estate", "type": "rss", "url": "https://www.hankyung.com/feed/realestate", "on": true},
+    {"name": "매일경제 경제", "cat": "econ", "type": "rss", "url": "https://www.mk.co.kr/rss/30100041/", "on": true},
+    {"name": "매일경제 부동산", "cat": "estate", "type": "rss", "url": "https://www.mk.co.kr/rss/50300009/", "on": true},
+    {"name": "고용노동부 정책자료", "cat": "policy", "type": "rss", "url": "https://www.moel.go.kr/rss/policy.do", "on": true},
+    {"name": "고용노동부 입법·행정예고", "cat": "policy", "type": "rss", "url": "https://www.moel.go.kr/rss/lawinfo.do", "on": true},
+    {"name": "데일리시큐", "cat": "security", "type": "rss", "url": "https://www.dailysecu.com/rss/allArticle.xml", "on": true}
+  ]
+}
