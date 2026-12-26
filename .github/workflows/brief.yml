@@ -1,0 +1,35 @@
+name: 미리 알림
+
+on:
+  schedule:
+    - cron: "7 21-23,0-13 * * *"   # 한국 시각 06:07 ~ 22:07, 매시간
+  workflow_dispatch: {}            # 'Run workflow' 버튼으로 바로 돌리기
+
+permissions:
+  contents: write                  # 결과 파일(out/state.json)을 저장하는 데만 씀
+
+concurrency:
+  group: brief
+
+jobs:
+  brief:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+      - name: 소식을 모으고 딥시크로 요약
+        env:
+          HIVE_API_KEY: ${{ secrets.HIVE_API_KEY }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: python3 -u brief.py once
+      - name: 결과 저장
+        if: always()
+        run: |
+          [ -f out/state.json ] || exit 0
+          git add out/state.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "새 소식 $(TZ=Asia/Seoul date '+%m-%d %H:%M')"
+          git pull --rebase
+          git push
