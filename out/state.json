@@ -1,25 +1,5 @@
 {
 "items": {
-"https://openai.com/index/animating-worlds": {
-"title": "Animating worlds",
-"url": "https://openai.com/index/animating-worlds",
-"src": "OpenAI",
-"cat": "ai",
-"note": "",
-"at": "2026-12-23T09:00",
-"n": 1,
-"seen": false
-},
-"https://openai.com/index/surprising-agent-behavior-in-eim1": {
-"title": "A Sonnet for Another Machine",
-"url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-"src": "OpenAI",
-"cat": "ai",
-"note": "",
-"at": "2026-12-23T09:00",
-"n": 2,
-"seen": false
-},
 "https://www.aitimes.com/news/articleView.html?idxno=218886": {
 "title": "클레이 연구소, AI 해법 나온 밀레니엄 난제 3개 '미해결' 목록서 제외",
 "url": "https://www.aitimes.com/news/articleView.html?idxno=218886",
@@ -1435,7 +1415,7 @@
 "url": "https://github.com/yetone/alma",
 "src": "GitHub 새로 뜨는 저장소",
 "cat": "tool",
-"note": "별 8026",
+"note": "별 8054",
 "at": "2026-12-24T21:09",
 "n": 160,
 "seen": false
@@ -1445,7 +1425,7 @@
 "url": "https://github.com/fursonek/smooth",
 "src": "GitHub 새로 뜨는 저장소",
 "cat": "tool",
-"note": "별 11919",
+"note": "별 12096",
 "at": "2026-12-25T07:29",
 "n": 162,
 "seen": false
@@ -1455,7 +1435,7 @@
 "url": "https://github.com/anomalyco/bloodshot",
 "src": "GitHub 새로 뜨는 저장소",
 "cat": "tool",
-"note": "별 6763",
+"note": "별 6896",
 "at": "2026-12-26T07:13",
 "n": 164,
 "seen": true
@@ -1465,7 +1445,7 @@
 "url": "https://github.com/adaptyteam/paywall-expert",
 "src": "GitHub 새로 뜨는 저장소",
 "cat": "tool",
-"note": "별 1270",
+"note": "별 1271",
 "at": "2026-12-24T10:17",
 "n": 166,
 "seen": false
@@ -1475,7 +1455,7 @@
 "url": "https://github.com/context-dot-dev/blood-browser",
 "src": "GitHub 새로 뜨는 저장소",
 "cat": "tool",
-"note": "별 4874",
+"note": "별 4976",
 "at": "2026-12-26T07:36",
 "n": 170,
 "seen": true
@@ -1485,7 +1465,7 @@
 "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
 "src": "GitHub 새로 뜨는 저장소",
 "cat": "tool",
-"note": "별 1130",
+"note": "별 1132",
 "at": "2026-12-25T10:54",
 "n": 171,
 "seen": true
@@ -1498,16 +1478,6 @@
 "note": "별 1521",
 "at": "2026-12-23T21:08",
 "n": 176,
-"seen": false
-},
-"https://github.com/erfanzar/inferrax": {
-"title": "erfanzar/inferrax",
-"url": "https://github.com/erfanzar/inferrax",
-"src": "GitHub 새로 뜨는 저장소",
-"cat": "tool",
-"note": "별 995",
-"at": "2026-12-23T08:17",
-"n": 178,
 "seen": false
 },
 "https://www.yna.co.kr/view/AKR20261226044200002": {
@@ -4485,7 +4455,7 @@
 "url": "https://github.com/MaxGramser/homeassistant_espscreen",
 "src": "해커뉴스 첫 화면",
 "cat": "tool",
-"note": "추천 261, 댓글 68",
+"note": "추천 262, 댓글 68",
 "at": "2026-12-26T19:26",
 "n": 483,
 "seen": true
@@ -4645,7 +4615,7 @@
 "url": "https://github.com/brocketdesign/cat-cursor",
 "src": "GitHub 새로 뜨는 저장소",
 "cat": "tool",
-"note": "별 1633",
+"note": "별 1645",
 "at": "2026-12-25T11:53",
 "n": 499,
 "seen": false
@@ -5185,7 +5155,7 @@
 "url": "https://last-page-game.vercel.app",
 "src": "해커뉴스 직접 만든 것",
 "cat": "tool",
-"note": "추천 41, 댓글 20",
+"note": "추천 42, 댓글 20",
 "at": "2026-12-26T23:18",
 "n": 555,
 "seen": true
@@ -5205,7 +5175,7 @@
 "url": "https://github.com/rysana-os/ftlc",
 "src": "GitHub 새로 뜨는 저장소",
 "cat": "tool",
-"note": "별 2042",
+"note": "별 2057",
 "at": "2026-12-26T01:00",
 "n": 557,
 "seen": true
@@ -7055,7 +7025,7 @@
 "url": "https://www.opensurgery.com",
 "src": "해커뉴스 직접 만든 것",
 "cat": "tool",
-"note": "추천 21, 댓글 17",
+"note": "추천 21, 댓글 18",
 "at": "2026-12-27T18:53",
 "n": 743,
 "seen": true
@@ -7075,7 +7045,7 @@
 "url": "https://github.com/everettjf/PocketNT",
 "src": "GitHub 새로 뜨는 저장소",
 "cat": "tool",
-"note": "추천 63, 댓글 16",
+"note": "별 2450",
 "at": "2026-12-26T10:02",
 "n": 745,
 "seen": false
@@ -7885,7 +7855,7 @@
 "url": "https://github.com/Revealer-team/Terminus",
 "src": "GitHub 새로 뜨는 저장소",
 "cat": "tool",
-"note": "별 1121",
+"note": "별 1128",
 "at": "2026-12-26T08:54",
 "n": 826,
 "seen": false
@@ -11805,7 +11775,7 @@
 "url": "https://github.com/AgentlyLabs/OpenFactory",
 "src": "GitHub 새로 뜨는 저장소",
 "cat": "tool",
-"note": "별 1130",
+"note": "별 1185",
 "at": "2026-12-25T00:28",
 "n": 1219,
 "seen": false
@@ -13525,7 +13495,7 @@
 "url": "https://github.com/facebookresearch/stem-fission",
 "src": "해커뉴스 첫 화면",
 "cat": "tool",
-"note": "추천 148, 댓글 42",
+"note": "추천 152, 댓글 46",
 "at": "2026-12-29T06:28",
 "n": 1391,
 "seen": true
@@ -13635,7 +13605,7 @@
 "url": "https://yacht-simulator.up.railway.app",
 "src": "해커뉴스 직접 만든 것",
 "cat": "tool",
-"note": "추천 75, 댓글 20",
+"note": "추천 77, 댓글 21",
 "at": "2026-12-29T05:35",
 "n": 1402,
 "seen": true
@@ -15520,16 +15490,6 @@
 "n": 1590,
 "seen": false
 },
-"https://www.producthunt.com/products/miniartisan": {
-"title": "MiniArtisan",
-"url": "https://www.producthunt.com/products/miniartisan",
-"src": "Product Hunt",
-"cat": "tool",
-"note": "",
-"at": "2026-12-23T07:26",
-"n": 1591,
-"seen": false
-},
 "https://www.producthunt.com/products/dinghy-2": {
 "title": "Dinghy Chat",
 "url": "https://www.producthunt.com/products/dinghy-2",
@@ -15585,7 +15545,7 @@
 "url": "https://github.com/kklemon/gpucc",
 "src": "해커뉴스 첫 화면",
 "cat": "tool",
-"note": "추천 99, 댓글 58",
+"note": "추천 111, 댓글 62",
 "at": "2026-12-28T07:56",
 "n": 1597,
 "seen": false
@@ -15705,7 +15665,7 @@
 "url": "https://github.com/zhinea/tinydroid",
 "src": "GitHub 새로 뜨는 저장소",
 "cat": "tool",
-"note": "별 2083",
+"note": "별 2342",
 "at": "2026-12-28T13:20",
 "n": 1609,
 "seen": true
@@ -15715,7 +15675,7 @@
 "url": "https://github.com/andrew-babo/gflow4ai",
 "src": "GitHub 새로 뜨는 저장소",
 "cat": "tool",
-"note": "별 2062",
+"note": "별 2072",
 "at": "2026-12-29T18:47",
 "n": 1610,
 "seen": true
@@ -17615,7 +17575,7 @@
 "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
 "src": "해커뉴스 첫 화면",
 "cat": "tool",
-"note": "추천 1253, 댓글 658",
+"note": "추천 1531, 댓글 761",
 "at": "2026-12-29T23:16",
 "n": 1800,
 "seen": true
@@ -17635,7 +17595,7 @@
 "url": "https://380kv.eu/",
 "src": "해커뉴스 첫 화면",
 "cat": "tool",
-"note": "추천 363, 댓글 146",
+"note": "추천 587, 댓글 239",
 "at": "2026-12-30T01:56",
 "n": 1802,
 "seen": true
@@ -17645,7 +17605,7 @@
 "url": "https://github.com/simeronAI/marlin",
 "src": "해커뉴스 첫 화면",
 "cat": "tool",
-"note": "추천 334, 댓글 90",
+"note": "추천 448, 댓글 115",
 "at": "2026-12-30T00:45",
 "n": 1803,
 "seen": true
@@ -17665,7 +17625,7 @@
 "url": "https://github.com/constantterm/gln",
 "src": "해커뉴스 첫 화면",
 "cat": "tool",
-"note": "추천 242, 댓글 163",
+"note": "추천 293, 댓글 203",
 "at": "2026-12-29T20:58",
 "n": 1805,
 "seen": true
@@ -17675,7 +17635,7 @@
 "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
 "src": "해커뉴스 첫 화면",
 "cat": "tool",
-"note": "추천 202, 댓글 66",
+"note": "추천 362, 댓글 116",
 "at": "2026-12-29T23:34",
 "n": 1806,
 "seen": true
@@ -17685,7 +17645,7 @@
 "url": "https://kantiai.com/",
 "src": "해커뉴스 첫 화면",
 "cat": "tool",
-"note": "추천 187, 댓글 71",
+"note": "추천 215, 댓글 77",
 "at": "2026-12-29T23:34",
 "n": 1807,
 "seen": true
@@ -17695,7 +17655,7 @@
 "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
 "src": "해커뉴스 첫 화면",
 "cat": "tool",
-"note": "추천 171, 댓글 17",
+"note": "추천 239, 댓글 26",
 "at": "2026-12-30T01:30",
 "n": 1808,
 "seen": true
@@ -17765,7 +17725,7 @@
 "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
 "src": "해커뉴스 첫 화면",
 "cat": "tool",
-"note": "추천 57, 댓글 4",
+"note": "추천 731, 댓글 280",
 "at": "2026-12-30T05:01",
 "n": 1815,
 "seen": true
@@ -17815,7 +17775,7 @@
 "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
 "src": "해커뉴스 첫 화면",
 "cat": "tool",
-"note": "추천 26, 댓글 8",
+"note": "추천 150, 댓글 71",
 "at": "2026-12-30T04:14",
 "n": 1820,
 "seen": true
@@ -17845,7 +17805,7 @@
 "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
 "src": "해커뉴스 첫 화면",
 "cat": "tool",
-"note": "추천 10, 댓글 4",
+"note": "추천 157, 댓글 25",
 "at": "2026-12-30T05:17",
 "n": 1823,
 "seen": true
@@ -17855,7 +17815,7 @@
 "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
 "src": "해커뉴스 첫 화면",
 "cat": "tool",
-"note": "추천 5, 댓글 2",
+"note": "추천 77, 댓글 30",
 "at": "2026-12-30T05:13",
 "n": 1824,
 "seen": true
@@ -17865,7 +17825,7 @@
 "url": "https://github.com/AmaLS367/AmaFloat",
 "src": "해커뉴스 직접 만든 것",
 "cat": "tool",
-"note": "추천 16, 댓글 9",
+"note": "추천 22, 댓글 10",
 "at": "2026-12-29T21:02",
 "n": 1825,
 "seen": true
@@ -17875,7 +17835,7 @@
 "url": "https://buildwithchorus.com/review",
 "src": "해커뉴스 직접 만든 것",
 "cat": "tool",
-"note": "추천 48, 댓글 1",
+"note": "추천 55, 댓글 1",
 "at": "2026-12-29T12:15",
 "n": 1826,
 "seen": true
@@ -17885,7 +17845,7 @@
 "url": "https://github.com/NarYuki/Droidmony",
 "src": "GitHub 새로 뜨는 저장소",
 "cat": "tool",
-"note": "별 1399",
+"note": "별 1579",
 "at": "2026-12-28T17:05",
 "n": 1827,
 "seen": false
@@ -17905,7 +17865,7 @@
 "url": "https://github.com/andrewtdiz/anime-pilot",
 "src": "GitHub 새로 뜨는 저장소",
 "cat": "tool",
-"note": "별 1075",
+"note": "별 1113",
 "at": "2026-12-26T12:51",
 "n": 1829,
 "seen": false
@@ -17915,7 +17875,7 @@
 "url": "https://github.com/AliSharjeell/BUADive",
 "src": "GitHub 새로 뜨는 저장소",
 "cat": "tool",
-"note": "별 966",
+"note": "별 1004",
 "at": "2026-12-26T00:26",
 "n": 1830,
 "seen": false
@@ -17949,9 +17909,1412 @@
 "at": "2026-12-30T01:31",
 "n": 1833,
 "seen": true
+},
+"https://www.aitimes.com/news/articleView.html?idxno=218778": {
+"title": "[AI리더의 서가] AI 시대의 엔지니어링 전략",
+"url": "https://www.aitimes.com/news/articleView.html?idxno=218778",
+"src": "AI타임스",
+"cat": "ai",
+"note": "",
+"at": "2026-12-30T09:00",
+"n": 1834,
+"seen": true
+},
+"https://www.aitimes.com/news/articleView.html?idxno=218989": {
+"title": "구글, 해킹으로 제미나이 2종 코드 유출...'가중치' 탈취 여부 미공개",
+"url": "https://www.aitimes.com/news/articleView.html?idxno=218989",
+"src": "AI타임스",
+"cat": "ai",
+"note": "",
+"at": "2026-12-30T06:52",
+"n": 1835,
+"seen": true
+},
+"https://www.aitimes.com/news/articleView.html?idxno=218957": {
+"title": "[12월29일] 2026년 AI 결산 : 예상을 앞지른 기술, 시험대에 오른 산업",
+"url": "https://www.aitimes.com/news/articleView.html?idxno=218957",
+"src": "AI타임스",
+"cat": "ai",
+"note": "",
+"at": "2026-12-30T06:50",
+"n": 1836,
+"seen": true
+},
+"https://news.hada.io/topic?id=39973&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+"title": "Ask HN: 짧지만 정보 밀도가 높은 책 중 어떤 책이 가장 좋았나요?",
+"url": "https://news.hada.io/topic?id=39973&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+"src": "GeekNews",
+"cat": "tool",
+"note": "",
+"at": "2026-12-30T09:31",
+"n": 1837,
+"seen": true
+},
+"https://news.hada.io/topic?id=39971&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+"title": "ZONOS3-Small - 여러 사람의 대화와 감정, 주변 소리까지 이해하고 생성하는 오디오 모델",
+"url": "https://news.hada.io/topic?id=39971&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+"src": "GeekNews",
+"cat": "tool",
+"note": "",
+"at": "2026-12-30T09:10",
+"n": 1838,
+"seen": true
+},
+"https://news.hada.io/topic?id=39970&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+"title": "개발자들은 왜 일자리를 잃을 생각에 신이 났을까?",
+"url": "https://news.hada.io/topic?id=39970&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+"src": "GeekNews",
+"cat": "tool",
+"note": "",
+"at": "2026-12-30T09:08",
+"n": 1839,
+"seen": true
+},
+"https://news.hada.io/topic?id=39969&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+"title": "Linux man-pages 메인테이너가 후원 부족으로 작업을 무기한 중단한다",
+"url": "https://news.hada.io/topic?id=39969&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+"src": "GeekNews",
+"cat": "tool",
+"note": "",
+"at": "2026-12-30T09:05",
+"n": 1840,
+"seen": true
+},
+"https://news.hada.io/topic?id=39968&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+"title": "TailRemote - 별도 앱 설치 없이 브라우저로 접속하는 0.5MB 원격 데스크톱",
+"url": "https://news.hada.io/topic?id=39968&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+"src": "GeekNews",
+"cat": "tool",
+"note": "",
+"at": "2026-12-30T09:00",
+"n": 1841,
+"seen": true
+},
+"https://news.hada.io/topic?id=39967&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+"title": "작고 별나고 손이 많이 가는 언어 모델을 처음부터 만들기",
+"url": "https://news.hada.io/topic?id=39967&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+"src": "GeekNews",
+"cat": "tool",
+"note": "",
+"at": "2026-12-30T08:31",
+"n": 1842,
+"seen": true
+},
+"https://news.hada.io/topic?id=39966&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+"title": "Show GN: 500hPa - 기상학과 출신이 만든 쉬운 대기과학 날씨 웹앱",
+"url": "https://news.hada.io/topic?id=39966&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+"src": "GeekNews",
+"cat": "tool",
+"note": "",
+"at": "2026-12-30T08:30",
+"n": 1843,
+"seen": true
+},
+"https://news.hada.io/topic?id=39965&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+"title": "로컬 사용자가 비밀번호 없이 루트 권한을 얻을 수 있는 26년 된 glibc 버그",
+"url": "https://news.hada.io/topic?id=39965&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+"src": "GeekNews",
+"cat": "tool",
+"note": "",
+"at": "2026-12-30T07:33",
+"n": 1844,
+"seen": true
+},
+"https://news.hada.io/topic?id=39963&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+"title": "인터넷 아카이브에 레이브 테이프 1,700개가 올라옴",
+"url": "https://news.hada.io/topic?id=39963&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+"src": "GeekNews",
+"cat": "tool",
+"note": "",
+"at": "2026-12-30T06:31",
+"n": 1845,
+"seen": true
+},
+"https://news.hada.io/topic?id=39962&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+"title": "바이브 코딩으로 만든 프로젝트는 오픈소스라도 믿지 말라",
+"url": "https://news.hada.io/topic?id=39962&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+"src": "GeekNews",
+"cat": "tool",
+"note": "",
+"at": "2026-12-30T05:39",
+"n": 1846,
+"seen": true
+},
+"https://news.hada.io/topic?id=39961&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+"title": "Anthropic이 나쁜 회사인 이유",
+"url": "https://news.hada.io/topic?id=39961&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+"src": "GeekNews",
+"cat": "tool",
+"note": "",
+"at": "2026-12-30T05:36",
+"n": 1847,
+"seen": true
+},
+"https://news.ycombinator.com/item?id=51109767": {
+"title": "Ask HN: Best short but information dense books?",
+"url": "https://news.ycombinator.com/item?id=51109767",
+"src": "해커뉴스 첫 화면",
+"cat": "tool",
+"note": "추천 291, 댓글 234",
+"at": "2026-12-30T05:50",
+"n": 1848,
+"seen": true
+},
+"https://hkattelu.com/blog/why-is-everyone-making-the-same-game": {
+"title": "Why is everyone making the same game?",
+"url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+"src": "해커뉴스 첫 화면",
+"cat": "tool",
+"note": "추천 280, 댓글 202",
+"at": "2026-12-30T07:09",
+"n": 1849,
+"seen": true
+},
+"https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c": {
+"title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+"url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+"src": "해커뉴스 첫 화면",
+"cat": "tool",
+"note": "추천 159, 댓글 16",
+"at": "2026-12-30T02:06",
+"n": 1850,
+"seen": true
+},
+"https://pentester.ca/blog/troomi": {
+"title": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
+"url": "https://pentester.ca/blog/troomi",
+"src": "해커뉴스 첫 화면",
+"cat": "tool",
+"note": "추천 108, 댓글 39",
+"at": "2026-12-30T04:11",
+"n": 1851,
+"seen": true
+},
+"https://codeberg.org/ezemtsov/ewm": {
+"title": "EWM – Emacs Wayland Manager",
+"url": "https://codeberg.org/ezemtsov/ewm",
+"src": "해커뉴스 첫 화면",
+"cat": "tool",
+"note": "추천 104, 댓글 10",
+"at": "2026-12-29T14:16",
+"n": 1852,
+"seen": true
+},
+"https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com": {
+"title": "Happy 17th Birthday to Krebsonsecurity.com",
+"url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+"src": "해커뉴스 첫 화면",
+"cat": "tool",
+"note": "추천 104, 댓글 6",
+"at": "2026-12-30T08:33",
+"n": 1853,
+"seen": true
+},
+"https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers": {
+"title": "The next wave of software innovation will come from removing layers",
+"url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+"src": "해커뉴스 첫 화면",
+"cat": "tool",
+"note": "추천 103, 댓글 39",
+"at": "2026-12-30T00:33",
+"n": 1854,
+"seen": true
+},
+"https://boppreh.com/strings": {
+"title": "String operations are evil",
+"url": "https://boppreh.com/strings",
+"src": "해커뉴스 첫 화면",
+"cat": "tool",
+"note": "추천 80, 댓글 32",
+"at": "2026-12-30T06:29",
+"n": 1855,
+"seen": true
+},
+"https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601": {
+"title": "A £6 radar motion sensor that detects people through a closed door",
+"url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+"src": "해커뉴스 첫 화면",
+"cat": "tool",
+"note": "추천 75, 댓글 10",
+"at": "2026-12-29T12:36",
+"n": 1856,
+"seen": true
+},
+"https://blog.magnolia-ca.eu/signer": {
+"title": "Using Merkle trees as a final line of defense and a challenge",
+"url": "https://blog.magnolia-ca.eu/signer/",
+"src": "해커뉴스 첫 화면",
+"cat": "tool",
+"note": "추천 73, 댓글 5",
+"at": "2026-12-29T12:01",
+"n": 1857,
+"seen": true
+},
+"https://melb.now": {
+"title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+"url": "https://melb.now/",
+"src": "해커뉴스 첫 화면",
+"cat": "tool",
+"note": "추천 67, 댓글 32",
+"at": "2026-12-29T14:12",
+"n": 1858,
+"seen": true
+},
+"https://john-leitch.github.io/win31.html": {
+"title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+"url": "https://john-leitch.github.io/win31.html",
+"src": "해커뉴스 첫 화면",
+"cat": "tool",
+"note": "추천 61, 댓글 25",
+"at": "2026-12-30T00:16",
+"n": 1859,
+"seen": true
+},
+"https://theblazehen.github.io/texfont": {
+"title": "TexFont: A font that typesets LaTeX",
+"url": "https://theblazehen.github.io/texfont/",
+"src": "해커뉴스 첫 화면",
+"cat": "tool",
+"note": "추천 60, 댓글 8",
+"at": "2026-12-30T02:13",
+"n": 1860,
+"seen": true
+},
+"https://github.com/colombo-77/trapman": {
+"title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+"url": "https://github.com/colombo-77/trapman",
+"src": "해커뉴스 첫 화면",
+"cat": "tool",
+"note": "추천 58, 댓글 5",
+"at": "2026-12-29T20:30",
+"n": 1861,
+"seen": true
+},
+"https://news.ntppool.org/2026/12/country-capacity": {
+"title": "NTP Pool: Overserved and underserved countries",
+"url": "https://news.ntppool.org/2026/12/country-capacity/",
+"src": "해커뉴스 첫 화면",
+"cat": "tool",
+"note": "추천 42, 댓글 6",
+"at": "2026-12-29T06:47",
+"n": 1862,
+"seen": true
+},
+"https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built": {
+"title": "How Postgres Gets Developed",
+"url": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/",
+"src": "해커뉴스 첫 화면",
+"cat": "tool",
+"note": "추천 38, 댓글 7",
+"at": "2026-12-30T05:16",
+"n": 1863,
+"seen": true
+},
+"https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir": {
+"title": "Building a joyful and extensive font-testing machine",
+"url": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
+"src": "해커뉴스 첫 화면",
+"cat": "tool",
+"note": "추천 31, 댓글 2",
+"at": "2026-12-29T16:39",
+"n": 1864,
+"seen": true
+},
+"https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers": {
+"title": "Scientists turned fish cells into lasers",
+"url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+"src": "해커뉴스 첫 화면",
+"cat": "tool",
+"note": "추천 22, 댓글 2",
+"at": "2026-12-29T13:10",
+"n": 1865,
+"seen": true
+},
+"https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6": {
+"title": "Oooops they did it again",
+"url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+"src": "해커뉴스 첫 화면",
+"cat": "tool",
+"note": "추천 17, 댓글 3",
+"at": "2026-12-30T09:04",
+"n": 1866,
+"seen": true
+},
+"http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html": {
+"title": "ChatGPT Is Not Your Friend",
+"url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+"src": "해커뉴스 첫 화면",
+"cat": "tool",
+"note": "추천 15, 댓글 2",
+"at": "2026-12-30T10:09",
+"n": 1867,
+"seen": true
+},
+"https://omalled.com/projects/apps/uncraq": {
+"title": "Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser",
+"url": "https://omalled.com/projects/apps/uncraq/",
+"src": "해커뉴스 직접 만든 것",
+"cat": "tool",
+"note": "추천 17, 댓글 2",
+"at": "2026-12-29T09:28",
+"n": 1868,
+"seen": true
+},
+"https://github.com/FogTsuchikage/Lossless-Scaling-Desktop": {
+"title": "FogTsuchikage/Lossless-Scaling-Desktop",
+"url": "https://github.com/FogTsuchikage/Lossless-Scaling-Desktop",
+"src": "GitHub 새로 뜨는 저장소",
+"cat": "tool",
+"note": "별 1108",
+"at": "2026-12-30T06:05",
+"n": 1869,
+"seen": true
+},
+"https://github.com/EddizEge/nobody": {
+"title": "EddizEge/nobody",
+"url": "https://github.com/EddizEge/nobody",
+"src": "GitHub 새로 뜨는 저장소",
+"cat": "tool",
+"note": "별 972",
+"at": "2026-12-28T05:51",
+"n": 1870,
+"seen": false
+},
+"https://www.yna.co.kr/view/AKR20261230068900054": {
+"title": "한전KPS 사장, 취임 당일 고위직 인사 번복 논란",
+"url": "https://www.yna.co.kr/view/AKR20261230068900054",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T10:46",
+"n": 1871,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230073800002": {
+"title": "[경제스냅] 김밥·콤부차 HS코드는?…관세청 'K-푸드 품목분류 가이드북'",
+"url": "https://www.yna.co.kr/view/AKR20261230073800002",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T10:44",
+"n": 1872,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230069100002": {
+"title": "\"누구나 금융서비스 이용할 권리\"…금융기본권 법제화 제언",
+"url": "https://www.yna.co.kr/view/AKR20261230069100002",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T10:44",
+"n": 1873,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230072100008": {
+"title": "[신년사] 민동욱 상장사협의회장 \"선진적 지배구조 확립 힘쓸 것\"",
+"url": "https://www.yna.co.kr/view/AKR20261230072100008",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T10:43",
+"n": 1874,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230039600030": {
+"title": "삼성웰스토리, 식자재 고객사 마케팅 지원…거래액 10% 증가",
+"url": "https://www.yna.co.kr/view/AKR20261230039600030",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T10:41",
+"n": 1875,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230072800002": {
+"title": "[인사] 보험개발원",
+"url": "https://www.yna.co.kr/view/AKR20261230072800002",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T10:41",
+"n": 1876,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230017853002": {
+"title": "고물가·고금리에 얼어붙은 소비…설비투자도 두달째 감소(종합2보)",
+"url": "https://www.yna.co.kr/view/AKR20261230017853002",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T10:41",
+"n": 1877,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230036700030": {
+"title": "LG생활건강, 모발 에센스 '블루 펩타이드 에센스' 출시",
+"url": "https://www.yna.co.kr/view/AKR20261230036700030",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T10:39",
+"n": 1878,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230069200008": {
+"title": "[인사] 교보증권",
+"url": "https://www.yna.co.kr/view/AKR20261230069200008",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T10:34",
+"n": 1879,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230066300002": {
+"title": "새해 보험 뭐가 달라지나…미청구 실손보험금 한눈에",
+"url": "https://www.yna.co.kr/view/AKR20261230066300002",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T10:34",
+"n": 1880,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230065100003": {
+"title": "E1, 1월 LPG 국내 공급가격 동결…프로판 ㎏당 1천623원",
+"url": "https://www.yna.co.kr/view/AKR20261230065100003",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T10:31",
+"n": 1881,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230062900057": {
+"title": "울주군, 행안부 마을기업 정책평가 '장려'…특교세 5천만원 확보",
+"url": "https://www.yna.co.kr/view/AKR20261230062900057",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T10:31",
+"n": 1882,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230063300011": {
+"title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+"url": "https://www.yna.co.kr/view/AKR20261230063300011",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T10:30",
+"n": 1883,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230064300008": {
+"title": "iM증권, 정기 조직 개편…디지털플랫폼 부문 신설",
+"url": "https://www.yna.co.kr/view/AKR20261230064300008",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T10:29",
+"n": 1884,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230067100008": {
+"title": "[인사] DB증권·DB자산운용",
+"url": "https://www.yna.co.kr/view/AKR20261230067100008",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T10:27",
+"n": 1885,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230063600008": {
+"title": "[게시판] 미래에셋증권 유튜브 채널 '스마트머니', 구독자 300만명 돌파",
+"url": "https://www.yna.co.kr/view/AKR20261230063600008",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T10:27",
+"n": 1886,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230047000008": {
+"title": "\"나의 실수\" \"이번엔 다를 줄 알았다\"…애널리스트의 이례적 '증시 반성문'",
+"url": "https://www.yna.co.kr/view/AKR20261230047000008",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T10:26",
+"n": 1887,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261229162900530": {
+"title": "AI로 구직자 상담시간 18분서 73.8분으로 늘려…고용어워즈 시상",
+"url": "https://www.yna.co.kr/view/AKR20261229162900530",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T10:20",
+"n": 1888,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230053800030": {
+"title": "CJ제일제당 \"'햇반 30곡밥' 한정판 4주 만에 14만4천개 완판\"",
+"url": "https://www.yna.co.kr/view/AKR20261230053800030",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T10:15",
+"n": 1889,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230061700002": {
+"title": "[인사] 산은캐피탈",
+"url": "https://www.yna.co.kr/view/AKR20261230061700002",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T10:15",
+"n": 1890,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230058300008": {
+"title": "\"AI설비투자, 현금흐름 추월 전망…크레딧 시장서 조달수요 확대\"",
+"url": "https://www.yna.co.kr/view/AKR20261230058300008",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T10:14",
+"n": 1891,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230037200030": {
+"title": "오비맥주, 저칼로리 '카스 슈퍼 라이트' 출시…열량 40% 낮춰",
+"url": "https://www.yna.co.kr/view/AKR20261230037200030",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T10:11",
+"n": 1892,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230058000003": {
+"title": "LH, 올해 6천808호 '직접시행' 본궤도…당초 목표의 134% 달성",
+"url": "https://www.yna.co.kr/view/AKR20261230058000003",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T10:09",
+"n": 1893,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230053600052": {
+"title": "12월 경남 체감경기 하락…제조업·비제조업 모두 지수 떨어져",
+"url": "https://www.yna.co.kr/view/AKR20261230053600052",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T10:03",
+"n": 1894,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230048800064": {
+"title": "괴산군, 농작물재해보험 농민 부담률 7.5%로 낮춘다",
+"url": "https://www.yna.co.kr/view/AKR20261230048800064",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T10:03",
+"n": 1895,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230056200002": {
+"title": "[인사] 우리카드",
+"url": "https://www.yna.co.kr/view/AKR20261230056200002",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T10:01",
+"n": 1896,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230055400002": {
+"title": "[인사] BC카드",
+"url": "https://www.yna.co.kr/view/AKR20261230055400002",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T10:01",
+"n": 1897,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230054100002": {
+"title": "[코인프리즘] 스테이블코인 시장 커져도 은행 예금 비중은 왜 안 늘까",
+"url": "https://www.yna.co.kr/view/AKR20261230054100002",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T10:00",
+"n": 1898,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230035900004": {
+"title": "홈플러스 피해자들, MBK 김병주 불기소에 항고…\"용납 못해\"",
+"url": "https://www.yna.co.kr/view/AKR20261230035900004",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T10:00",
+"n": 1899,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230046700002": {
+"title": "우리 마을 약국·우체국 어딨나…3만8천 행정리 지도로 한눈에",
+"url": "https://www.yna.co.kr/view/AKR20261230046700002",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T10:00",
+"n": 1900,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230045100003": {
+"title": "AI 가전이 바꿀 일상은…LG전자, 국민대생과 기획전",
+"url": "https://www.yna.co.kr/view/AKR20261230045100003",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T10:00",
+"n": 1901,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230046900002": {
+"title": "전기·가스비 변동도 하도급대금에 반영…표준계약서 개정",
+"url": "https://www.yna.co.kr/view/AKR20261230046900002",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T10:00",
+"n": 1902,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230049100002": {
+"title": "AI 계좌이체·금융상품 추천 실증…내년 금융권 도입 시동",
+"url": "https://www.yna.co.kr/view/AKR20261230049100002",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T10:00",
+"n": 1903,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230055100062": {
+"title": "강원도, 장애인 공직 진출 기회 확대…필기시험 없이 8명 선발",
+"url": "https://www.yna.co.kr/view/AKR20261230055100062",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T09:59",
+"n": 1904,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230051800002": {
+"title": "우리금융, AI로 내부통제 강화…142개 항목 통합 관리",
+"url": "https://www.yna.co.kr/view/AKR20261230051800002",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T09:55",
+"n": 1905,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230052500008": {
+"title": "[인사] 부국증권",
+"url": "https://www.yna.co.kr/view/AKR20261230052500008",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T09:51",
+"n": 1906,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230048500008": {
+"title": "거래소, 새해 4일 증시 개장식…증권 매매거래 10시 시작",
+"url": "https://www.yna.co.kr/view/AKR20261230048500008",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T09:49",
+"n": 1907,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230049900054": {
+"title": "11월 전남광주특별시 소비 12.1% 감소",
+"url": "https://www.yna.co.kr/view/AKR20261230049900054",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T09:49",
+"n": 1908,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230044400002": {
+"title": "[경제스냅] 카카오뱅크 \"AI 서비스 출시 1년 7개월만에 이용자 700만명\"",
+"url": "https://www.yna.co.kr/view/AKR20261230044400002",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T09:40",
+"n": 1909,
+"seen": true
+},
+"https://www.yna.co.kr/view/AKR20261230045300008": {
+"title": "[특징주] 삼성SDS, 로봇·사이버보안 기대에 5% 급등",
+"url": "https://www.yna.co.kr/view/AKR20261230045300008",
+"src": "연합뉴스 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T09:37",
+"n": 1910,
+"seen": true
+},
+"https://www.hankyung.com/article/202612300153g": {
+"title": "정답 맞혔는데도 '탈락'이라니…취준생들 '희비' 갈린 이유",
+"url": "https://www.hankyung.com/article/202612300153g",
+"src": "한국경제 IT",
+"cat": "tool",
+"note": "",
+"at": "2026-12-30T09:44",
+"n": 1911,
+"seen": true
+},
+"https://www.hankyung.com/article/202612300081i": {
+"title": "프레스티지바이오파마, 항암제 바이오시밀러 美 허가 신청",
+"url": "https://www.hankyung.com/article/202612300081i",
+"src": "한국경제 IT",
+"cat": "tool",
+"note": "",
+"at": "2026-12-30T09:11",
+"n": 1912,
+"seen": true
+},
+"https://www.hankyung.com/article/202612300056i": {
+"title": "구글, 성탄절 해킹에 '제미나이 4' 코드 털렸다",
+"url": "https://www.hankyung.com/article/202612300056i",
+"src": "한국경제 IT",
+"cat": "tool",
+"note": "",
+"at": "2026-12-30T09:10",
+"n": 1913,
+"seen": true
+},
+"https://www.hankyung.com/article/2026122995367": {
+"title": "AI 가르치던 인간이 오히려 걸림돌?…딥시크 연구원의 경고",
+"url": "https://www.hankyung.com/article/2026122995367",
+"src": "한국경제 IT",
+"cat": "tool",
+"note": "",
+"at": "2026-12-29T22:53",
+"n": 1914,
+"seen": true
+},
+"https://www.hankyung.com/article/202612300136g": {
+"title": "20대는 시드니, 40대는 다낭…50대가 반한 여행지는?",
+"url": "https://www.hankyung.com/article/202612300136g",
+"src": "한국경제 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T09:45",
+"n": 1915,
+"seen": true
+},
+"https://www.hankyung.com/article/202612300030i": {
+"title": "외국인 금융부터 취업까지…전북銀 '브라보코리아' 가입자 폭증",
+"url": "https://www.hankyung.com/article/202612300030i",
+"src": "한국경제 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T09:02",
+"n": 1916,
+"seen": true
+},
+"https://www.hankyung.com/article/202612309932i": {
+"title": "AI로 한국 은행 뚫은 中 해커…\"이걸로 어떻게 돈 벌어?\" 물었다",
+"url": "https://www.hankyung.com/article/202612309932i",
+"src": "한국경제 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T09:00",
+"n": 1917,
+"seen": true
+},
+"https://www.hankyung.com/article/202612274323i": {
+"title": "디지털자산 거래소 대주주 지분 제한, 위헌 소지는? [김기동의 크립토 인사이트]",
+"url": "https://www.hankyung.com/article/202612274323i",
+"src": "한국경제 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T09:00",
+"n": 1918,
+"seen": true
+},
+"https://www.hankyung.com/article/202612299538i": {
+"title": "'더는 중국서 사업 못 하겠다'…16년 만에 '백기' 든 사연 [차이나 워치]",
+"url": "https://www.hankyung.com/article/202612299538i",
+"src": "한국경제 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T08:50",
+"n": 1919,
+"seen": true
+},
+"https://www.hankyung.com/article/202612309917i": {
+"title": "\"AI 직원과 협업할 역량 중요해졌다\"…김남정 동원 회장의 주문",
+"url": "https://www.hankyung.com/article/202612309917i",
+"src": "한국경제 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T08:34",
+"n": 1920,
+"seen": true
+},
+"https://www.hankyung.com/article/202612309903i": {
+"title": "크리스마스에 뚫린 코인베이스…8600만달러 털렸다",
+"url": "https://www.hankyung.com/article/202612309903i",
+"src": "한국경제 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T08:30",
+"n": 1921,
+"seen": true
+},
+"https://www.hankyung.com/article/202612309880i": {
+"title": "美 지방채 수익률 20년 만에 최고…고액 자산가 몰린다",
+"url": "https://www.hankyung.com/article/202612309880i",
+"src": "한국경제 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T08:27",
+"n": 1922,
+"seen": true
+},
+"https://www.hankyung.com/article/2026123098497": {
+"title": "[속보] 11월 생산 0.6% 증가·소매판매 1.8% 감소…투자 1.3%↓",
+"url": "https://www.hankyung.com/article/2026123098497",
+"src": "한국경제 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T08:03",
+"n": 1923,
+"seen": true
+},
+"https://www.hankyung.com/article/202612309604i": {
+"title": "한창 패딩 팔아야 할 시기에…엉뚱한 상품이 '효자' 됐다 [장서우의 하입:hype]",
+"url": "https://www.hankyung.com/article/202612309604i",
+"src": "한국경제 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T08:00",
+"n": 1924,
+"seen": true
+},
+"https://www.hankyung.com/article/202612299533i": {
+"title": "\"테슬라 1270만원? 우린 공짜\"…車업계 뒤흔든 '파격 선언' [차이나 워치]",
+"url": "https://www.hankyung.com/article/202612299533i",
+"src": "한국경제 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T07:42",
+"n": 1925,
+"seen": true
+},
+"https://www.hankyung.com/article/202612299084i": {
+"title": "통신사에 이메일 한 통 보냈다가…70만원 받아낸 사연",
+"url": "https://www.hankyung.com/article/202612299084i",
+"src": "한국경제 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T07:00",
+"n": 1926,
+"seen": true
+},
+"https://www.hankyung.com/article/2026122992001": {
+"title": "'이제 통 넓은 바지 안 입을래'…여성들 푹 빠진 옷 정체",
+"url": "https://www.hankyung.com/article/2026122992001",
+"src": "한국경제 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T06:00",
+"n": 1927,
+"seen": true
+},
+"https://www.hankyung.com/article/202612297693i": {
+"title": "햄버거 때문에 5시간 줄 섰다…뜻밖의 '새벽 오픈런' 속사정 [2026 트렌드워치 ②]",
+"url": "https://www.hankyung.com/article/202612297693i",
+"src": "한국경제 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T06:00",
+"n": 1928,
+"seen": true
+},
+"https://www.hankyung.com/article/202612241260g": {
+"title": "남의 집에선 헤매더니 자기 집에선 척척…장보기 맡겼더니 [AI비서 실력고사⑤]",
+"url": "https://www.hankyung.com/article/202612241260g",
+"src": "한국경제 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T06:00",
+"n": 1929,
+"seen": true
+},
+"https://www.hankyung.com/article/202612309588i": {
+"title": "\"내년에도 80% 가까이 오른다\"…월가가 뽑은 2027년 유망종목",
+"url": "https://www.hankyung.com/article/202612309588i",
+"src": "한국경제 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T00:42",
+"n": 1930,
+"seen": true
+},
+"https://www.hankyung.com/article/202612309578i": {
+"title": "월가 강세론자의 경고…산타랠리 또다른 복병은? [박신영의 개장전 요것만]",
+"url": "https://www.hankyung.com/article/202612309578i",
+"src": "한국경제 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T00:20",
+"n": 1931,
+"seen": true
+},
+"https://www.hankyung.com/article/202612299542i": {
+"title": "중국인은 싸게 먹는다는데…한국서 가격 뛴 '과일' 정체 [프라이스&]",
+"url": "https://www.hankyung.com/article/202612299542i",
+"src": "한국경제 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-29T23:01",
+"n": 1932,
+"seen": true
+},
+"https://www.hankyung.com/article/202612299531i": {
+"title": "최고성능 AI에 천문학적 투자했는데…기업들 '가성비AI' 찾는다",
+"url": "https://www.hankyung.com/article/202612299531i",
+"src": "한국경제 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-29T22:56",
+"n": 1933,
+"seen": true
+},
+"https://www.hankyung.com/article/202612300262i": {
+"title": "호반, 아파트 커뮤니티에 AI 조리 로봇…사흘간 덮밥 400그릇 제공",
+"url": "https://www.hankyung.com/article/202612300262i",
+"src": "한국경제 부동산",
+"cat": "estate",
+"note": "",
+"at": "2026-12-30T09:51",
+"n": 1934,
+"seen": true
+},
+"https://www.hankyung.com/article/202612300220i": {
+"title": "'재택근무보다 출근이 낫다'…직장인 홀린 '특급 사무실'",
+"url": "https://www.hankyung.com/article/202612300220i",
+"src": "한국경제 부동산",
+"cat": "estate",
+"note": "",
+"at": "2026-12-30T09:38",
+"n": 1935,
+"seen": true
+},
+"https://www.hankyung.com/article/2026123099196": {
+"title": "광주에 첫 '래미안' 들어선다…4718가구에 공사비 2조원",
+"url": "https://www.hankyung.com/article/2026123099196",
+"src": "한국경제 부동산",
+"cat": "estate",
+"note": "",
+"at": "2026-12-30T08:43",
+"n": 1936,
+"seen": true
+},
+"https://www.hankyung.com/article/202612309863H": {
+"title": "합정동 골목서 식당 열더니…샘킴, 9년 만에 '50억 건물주' [집코노미-핫!부동산]",
+"url": "https://www.hankyung.com/article/202612309863H",
+"src": "한국경제 부동산",
+"cat": "estate",
+"note": "",
+"at": "2026-12-30T08:18",
+"n": 1937,
+"seen": true
+},
+"https://www.hankyung.com/article/2026122983586": {
+"title": "31억9000만원→26억7500만원…내 아파트도 아닌데 '초긴장' [주간이집]",
+"url": "https://www.hankyung.com/article/2026122983586",
+"src": "한국경제 부동산",
+"cat": "estate",
+"note": "",
+"at": "2026-12-30T06:30",
+"n": 1938,
+"seen": true
+},
+"https://www.mk.co.kr/news/economy/12245824": {
+"title": "‘중고차는 현기차’ 국룰 올해도 통했다…아들은 아반떼, 아빠는 그랜저",
+"url": "https://www.mk.co.kr/news/economy/12245824",
+"src": "매일경제 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T10:07",
+"n": 1939,
+"seen": true
+},
+"https://www.mk.co.kr/news/economy/12245823": {
+"title": "가계 예대금리차 석 달 만에 다시 확대",
+"url": "https://www.mk.co.kr/news/economy/12245823",
+"src": "매일경제 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T10:06",
+"n": 1940,
+"seen": true
+},
+"https://www.mk.co.kr/news/economy/12245820": {
+"title": "현대모비스, 중국 사업 탄력받는다…한국씨티은행과 ‘묶인 자금’ 활용길 열어",
+"url": "https://www.mk.co.kr/news/economy/12245820",
+"src": "매일경제 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T10:02",
+"n": 1941,
+"seen": true
+},
+"https://www.mk.co.kr/news/economy/12245727": {
+"title": "푸본현대생명, 양성종양부터 항암치료까지 보장 ‘100세까지 암케어보험’ 선봬",
+"url": "https://www.mk.co.kr/news/economy/12245727",
+"src": "매일경제 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T09:07",
+"n": 1942,
+"seen": true
+},
+"https://www.mk.co.kr/news/economy/12245690": {
+"title": "[속보] 11월 생산 0.6% 증가·소매판매 1.8% 감소…투자도 1.3%↓",
+"url": "https://www.mk.co.kr/news/economy/12245690",
+"src": "매일경제 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T08:03",
+"n": 1943,
+"seen": true
+},
+"https://www.mk.co.kr/news/it/12245656": {
+"title": "구글 뚫렸다…해커에 차세대 AI ‘제미나이4’ 코드 도난",
+"url": "https://www.mk.co.kr/news/it/12245656",
+"src": "매일경제 경제",
+"cat": "econ",
+"note": "",
+"at": "2026-12-30T06:58",
+"n": 1944,
+"seen": true
+},
+"https://www.mk.co.kr/news/realestate/12245848": {
+"title": "“아파트보다 저렴한데 빌라보다 더 낫다?”…‘중간 규모 도심주택’ 대안 될까",
+"url": "https://www.mk.co.kr/news/realestate/12245848",
+"src": "매일경제 부동산",
+"cat": "estate",
+"note": "",
+"at": "2026-12-30T10:40",
+"n": 1945,
+"seen": true
+},
+"https://www.mk.co.kr/news/realestate/12245846": {
+"title": "호반그룹 아파트에 나타난 ‘이것’…사흘 만에 400그릇 뚝딱",
+"url": "https://www.mk.co.kr/news/realestate/12245846",
+"src": "매일경제 부동산",
+"cat": "estate",
+"note": "",
+"at": "2026-12-30T10:38",
+"n": 1946,
+"seen": true
+},
+"https://www.mk.co.kr/news/realestate/12245812": {
+"title": "“이 동네 집값 얼마야?”…올해 가장 많이 본 곳은 강남구, 아파트는 ‘이곳’",
+"url": "https://www.mk.co.kr/news/realestate/12245812",
+"src": "매일경제 부동산",
+"cat": "estate",
+"note": "",
+"at": "2026-12-30T09:52",
+"n": 1947,
+"seen": true
+},
+"https://www.mk.co.kr/news/realestate/12245714": {
+"title": "중랑구 한양수자인사가정파크 74.93㎡ 12억 8천만원… 최근 3년 신고가 [MAI부동산]",
+"url": "https://www.mk.co.kr/news/realestate/12245714",
+"src": "매일경제 부동산",
+"cat": "estate",
+"note": "",
+"at": "2026-12-30T08:58",
+"n": 1948,
+"seen": true
+},
+"https://www.mk.co.kr/news/realestate/12245715": {
+"title": "중랑구 건영캐스빌 84.6475㎡ 10억 5천만원 거래…최근 3년 신고가 [MAI부동산]",
+"url": "https://www.mk.co.kr/news/realestate/12245715",
+"src": "매일경제 부동산",
+"cat": "estate",
+"note": "",
+"at": "2026-12-30T08:58",
+"n": 1949,
+"seen": true
+},
+"https://www.mk.co.kr/news/realestate/12245716": {
+"title": "중랑구 신내9진흥 49.82㎡ 6억원 거래… 최근 3년 신고가 [MAI부동산]",
+"url": "https://www.mk.co.kr/news/realestate/12245716",
+"src": "매일경제 부동산",
+"cat": "estate",
+"note": "",
+"at": "2026-12-30T08:58",
+"n": 1950,
+"seen": true
+},
+"https://www.mk.co.kr/news/realestate/12245717": {
+"title": "강북구 미아동 삼각산아이원 59.758㎡, 8억 6700만원에 거래… 최근 3년 신고가 [MAI부동산]",
+"url": "https://www.mk.co.kr/news/realestate/12245717",
+"src": "매일경제 부동산",
+"cat": "estate",
+"note": "",
+"at": "2026-12-30T08:58",
+"n": 1951,
+"seen": true
+},
+"https://www.mk.co.kr/news/realestate/12245718": {
+"title": "서초구 우면동 서초네이처힐4단지 84.61㎡ 19억 8천만원 거래… 최근 3년 신고가 [MAI부동산]",
+"url": "https://www.mk.co.kr/news/realestate/12245718",
+"src": "매일경제 부동산",
+"cat": "estate",
+"note": "",
+"at": "2026-12-30T08:58",
+"n": 1952,
+"seen": true
+},
+"https://www.mk.co.kr/news/realestate/12245686": {
+"title": "[12/30, 매경부동산 추천매물] 인천 도화지구 10%대 독점 약국 상가 등",
+"url": "https://www.mk.co.kr/news/realestate/12245686",
+"src": "매일경제 부동산",
+"cat": "estate",
+"note": "",
+"at": "2026-12-30T07:48",
+"n": 1953,
+"seen": true
+},
+"https://www.dailysecu.com/news/articleView.html?idxno=210594": {
+"title": "네오위즈 피망 해킹…클라우드 접근 키 악용해 개인정보 유출, 탈퇴회원도 포함 가능성",
+"url": "https://www.dailysecu.com/news/articleView.html?idxno=210594",
+"src": "데일리시큐",
+"cat": "security",
+"note": "",
+"at": "2026-12-30T10:09",
+"n": 1954,
+"seen": true
+},
+"https://www.dailysecu.com/news/articleView.html?idxno=210593": {
+"title": "[단독] 삼성그룹 1TB 데이터 탈취 주장한 하이플록, 한 달 만에 “일부 자료 공개”…해외 8개국 언급, 진위여부 조사 필요",
+"url": "https://www.dailysecu.com/news/articleView.html?idxno=210593",
+"src": "데일리시큐",
+"cat": "security",
+"note": "",
+"at": "2026-12-30T08:13",
+"n": 1955,
+"seen": true
 }
 },
 "cards": [
+{
+"kind": "새 도구",
+"title": "브라우저만으로 다른 컴퓨터 화면을 보고 조작할 수 있어요",
+"body": "TailRemote는 원격으로 제어할 컴퓨터에만 설치하면 휴대폰·태블릿·다른 PC에서 별도 앱 없이 브라우저로 접속해 화면을 보고 조작하는 오픈소스 원격 데스크톱이에요. Tailscale이나 기존 VPN, LAN에서 링크나 QR 코드로 연결되고, WebRTC로 화면과 소리를 직접 전송해요. Electron·Qt·FFmpeg 없이 운영체제 네이티브 API를 쓰고, 지원 환경에서는 HEVC/H.264 하드웨어 인코딩으로 최대 120fps와 HDR10을 지원한다고 해요.",
+"idea": "부모님 PC 원격 지원용으로 QR 코드 하나만 보내는 안내 페이지를 만들어 볼 수 있어요.",
+"warn": [],
+"full": false,
+"links": [
+{
+"t": "TailRemote - 별도 앱 설치 없이 브라우저로 접속하는 0.5MB 원격 데스크톱",
+"u": "https://news.hada.io/topic?id=39968&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+"s": "GeekNews"
+}
+],
+"cat": "tool",
+"found": "2026-12-30T10:51"
+},
+{
+"kind": "새 도구",
+"title": "내 데이터로 초소형 챗봇을 처음부터 훈련하는 프레임워크가 소개됐어요",
+"body": "40C3에서 직접 만든 데이터로 초소형 챗봇을 처음부터 훈련하는 프레임워크를 소개했어요. 기업의 대규모 언어 모델이 여러 사람의 언어를 하나로 모사하는 것과 달리, 개성 있고 불완전한 챗봇을 함께 만드는 실험을 제안해요. 작은 챗봇과 대화하며 LLM의 작동 원리를 이해하고 훈련 과정에 직접 개입할 수 있다고 해요.",
+"idea": "내 말투나 지역어 데이터로 초소형 챗봇을 만들어 보는 개인 프로젝트",
+"warn": [],
+"full": false,
+"links": [
+{
+"t": "작고 별나고 손이 많이 가는 언어 모델을 처음부터 만들기",
+"u": "https://news.hada.io/topic?id=39967&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+"s": "GeekNews"
+}
+],
+"cat": "tool",
+"found": "2026-12-30T10:51"
+},
+{
+"kind": "새 도구",
+"title": "어제보다 몇 도 추운지 먼저 보여주는 날씨 웹앱이 나왔어요",
+"body": "기상학과 출신이 만든 500hPa는 홈 화면에 어제 대비 기온 비교 그래프, 비·눈 판별, 0도 기준선이 표시된 주간예보, 에어코리아 미세먼지를 담았어요. PRO 탭에서는 기상청·유럽 ECMWF·미국 GFS 공개 예보와 인근 AWS 1분 실황 편차를 비교하고, 500hPa·이슬점·습구온도·Skew-T·분석일기도를 용어집과 함께 볼 수 있어요. 기상청 HSR 레이더와 천리안 2A 위성도 함께 제공해요.",
+"idea": "날씨 앱을 만들 때 '어제보다 몇 도' 카드 하나만 먼저 넣어 보기",
+"warn": [],
+"full": false,
+"links": [
+{
+"t": "Show GN: 500hPa - 기상학과 출신이 만든 쉬운 대기과학 날씨 웹앱",
+"u": "https://news.hada.io/topic?id=39966&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+"s": "GeekNews"
+}
+],
+"cat": "tool",
+"found": "2026-12-30T10:51"
+},
+{
+"kind": "새 AI 기능",
+"title": "브라우저에서 그림의 균열을 줄이는 AI 도구가 나왔어요",
+"body": "Uncraq는 브라우저에서 바로 실행되는 AI 모델로, 오래된 그림의 크랙(균열)을 줄이면서 붓질 같은 세부를 보존하려 해요. 만든 사람은 NAFNet을 미세조정했고, 오래된 그림에서 추출한 크랙 패턴을 최근 그림에 합성해 학습 데이터를 만들었다고 밝혔어요. 다만 모든 그림에서 잘 되는 것은 아니어서 실패 사례를 보내 달라고 해요.",
+"idea": "그림 복원 전후를 비교하는 온라인 전시나 미술품 상태 기록 앱",
+"warn": [],
+"full": true,
+"links": [
+{
+"t": "Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser",
+"u": "https://omalled.com/projects/apps/uncraq/",
+"s": "해커뉴스 직접 만든 것"
+}
+],
+"cat": "tool",
+"found": "2026-12-30T10:51"
+},
+{
+"kind": "주의 · 확인해 볼 것",
+"title": "구글 제미나이4 코드가 해킹으로 유출됐어요",
+"body": "구글이 제미나이 모델을 시험하는 클라우드 환경이 외부 공격을 받아 '제미나이4 카본'과 '하이드로젠' 코드 사본이 빠져나갔다고 밝혔어요. 공격자는 직원 인증정보 관련 취약점을 이용했고, 모델 가중치까지 유출됐는지는 확인되지 않았어요. 구글은 고객 정보와 학습용 데이터 접근, 모델 조작 흔적은 아직 발견되지 않았다고 해요.",
+"idea": "AI 모델을 쓰는 서비스라면 '코드·가중치 보관 위치와 접근 권한'을 점검하는 체크리스트를 만들어 보기",
+"warn": [],
+"full": true,
+"links": [
+{
+"t": "구글, 해킹으로 제미나이 2종 코드 유출...'가중치' 탈취 여부 미공개",
+"u": "https://www.aitimes.com/news/articleView.html?idxno=218989",
+"s": "AI타임스"
+},
+{
+"t": "구글, 성탄절 해킹에 '제미나이 4' 코드 털렸다",
+"u": "https://www.hankyung.com/article/202612300056i",
+"s": "한국경제 IT"
+},
+{
+"t": "구글 뚫렸다…해커에 차세대 AI ‘제미나이4’ 코드 도난",
+"u": "https://www.mk.co.kr/news/it/12245656",
+"s": "매일경제 경제"
+}
+],
+"cat": "ai",
+"found": "2026-12-30T10:51"
+},
+{
+"kind": "바뀌는 제도 · 2027년 1월 1일부터",
+"title": "내년부터 실손24에서 놓친 보험금을 찾을 수 있어요",
+"body": "2027년 1분기부터 실손24 앱에서 최근 3년간 청구하지 않은 것으로 추정되는 진료 내역을 확인하고 간편하게 청구할 수 있어요. 1월 1일부터는 보험설계사 수수료를 계약 유지 기간에 나눠 지급하고, 키즈카페·의료사고·문신업 등 의무보험이 확대돼요. 보험사에는 기본자본비율 규제도 새로 도입돼요.",
+"idea": "가계 보험금 청구 누락을 알려주는 알림 서비스",
+"warn": [],
+"full": true,
+"links": [
+{
+"t": "새해 보험 뭐가 달라지나…미청구 실손보험금 한눈에",
+"u": "https://www.yna.co.kr/view/AKR20261230066300002",
+"s": "연합뉴스 경제"
+}
+],
+"cat": "econ",
+"found": "2026-12-30T10:51"
+},
+{
+"kind": "경제 지표 · 11월",
+"title": "11월 소매판매가 두 달 연속 줄었어요",
+"body": "국가데이터처의 11월 산업활동동향에서 전산업생산은 전월보다 0.6% 늘어 한 달 만에 반등했어요. 반면 소매판매는 1.8% 줄어 두 달 연속 감소했고, 내구재·준내구재·비내구재 등 전 상품군 판매가 두 달 연속 줄어든 것은 2020년 1~2월 이후 6년 9개월 만이에요. 설비투자는 1.3% 감소했고 서비스업 생산은 1.0% 증가했어요.",
+"idea": "매달 산업활동동향을 한 장 카드로 정리하는 뉴스레터",
+"warn": [],
+"full": true,
+"links": [
+{
+"t": "고물가·고금리에 얼어붙은 소비…설비투자도 두달째 감소(종합2보)",
+"u": "https://www.yna.co.kr/view/AKR20261230017853002",
+"s": "연합뉴스 경제"
+},
+{
+"t": "[속보] 11월 생산 0.6% 증가·소매판매 1.8% 감소…투자 1.3%↓",
+"u": "https://www.hankyung.com/article/2026123098497",
+"s": "한국경제 경제"
+},
+{
+"t": "[속보] 11월 생산 0.6% 증가·소매판매 1.8% 감소…투자도 1.3%↓",
+"u": "https://www.mk.co.kr/news/economy/12245690",
+"s": "매일경제 경제"
+}
+],
+"cat": "econ",
+"found": "2026-12-30T10:51"
+},
+{
+"kind": "돈 · 부동산",
+"title": "아파트와 빌라 사이 '중간 규모 도심주택' 논의가 시작됐어요",
+"body": "국가건축정책위원회가 저층주거지에서 여러 필지를 묶어 중층·중밀 공동주택을 짓는 '도심블록형 기본주택'을 대안으로 제안했어요. 통합 주차장과 보행 환경 개선을 기대하지만, 분양가·주차·환금성에서 아파트 대체재가 될지 우려도 나와요. 국토교통부와 국건위는 앞으로 사업 방식과 금융 지원, 법·제도 개선을 마련할 계획이에요.",
+"idea": "내가 사는 저층주거지 블록을 묶었을 때 주차·용적률이 어떻게 바뀌는지 미리 계산하는 앱",
+"warn": [],
+"full": true,
+"links": [
+{
+"t": "“아파트보다 저렴한데 빌라보다 더 낫다?”…‘중간 규모 도심주택’ 대안 될까",
+"u": "https://www.mk.co.kr/news/realestate/12245848",
+"s": "매일경제 부동산"
+}
+],
+"cat": "estate",
+"found": "2026-12-30T10:51"
+},
+{
+"kind": "돈 · 부동산",
+"title": "중랑구 아파트 거래가 잇따라 3년 신고가를 찍었어요",
+"body": "중랑구 한양수자인사가정파크 74.93㎡가 12억 8천만원, 건영캐스빌 84.6475㎡가 10억 5천만원, 신내9진흥 49.82㎡가 6억원에 거래돼 각각 최근 3년 신고가를 기록했어요. 매일경제 MAI부동산이 전한 거래예요.",
+"idea": "관심 단지의 신고가 거래를 알려주는 알림",
+"warn": [],
+"full": true,
+"links": [
+{
+"t": "중랑구 한양수자인사가정파크 74.93㎡ 12억 8천만원… 최근 3년 신고가 [MAI부동산]",
+"u": "https://www.mk.co.kr/news/realestate/12245714",
+"s": "매일경제 부동산"
+},
+{
+"t": "중랑구 건영캐스빌 84.6475㎡ 10억 5천만원 거래…최근 3년 신고가 [MAI부동산]",
+"u": "https://www.mk.co.kr/news/realestate/12245715",
+"s": "매일경제 부동산"
+},
+{
+"t": "중랑구 신내9진흥 49.82㎡ 6억원 거래… 최근 3년 신고가 [MAI부동산]",
+"u": "https://www.mk.co.kr/news/realestate/12245716",
+"s": "매일경제 부동산"
+}
+],
+"cat": "estate",
+"found": "2026-12-30T10:51"
+},
 {
 "kind": "주의 · 확인해 볼 것",
 "title": "쓰는 리눅스 서버가 아직 비밀번호 없이 관리자 권한을 내줄 수 있어요",
@@ -18338,244 +19701,102 @@
 ],
 "cat": "tool",
 "found": "2026-12-29T12:37"
-},
-{
-"kind": "바뀌는 제도 · 해석 기준",
-"title": "AI 비서가 개인정보를 다뤄도 책임은 서비스 사업자에게 있어요",
-"body": "개인정보보호위원회가 28일 '에이전틱 AI 개인정보 처리 안내서'를 발간했어요. 에이전트가 스스로 개인정보를 처리해도 보호 책임은 이를 처리하는 사업자에게 있다고 밝혔어요. 모델·플랫폼·외부 도구 제공자 등 서비스에 참여하는 쪽의 역할도 함께 다뤘어요.",
-"idea": "AI 비서 기능을 넣은 앱을 만든다면 개인정보 처리 흐름과 책임 범위를 정리한 체크리스트를 미리 만들어 두세요.",
-"warn": [],
-"full": false,
-"links": [
-{
-"t": "개인정보위, AI 비서 개인정보 책임·수집 범위 가이드라인 제시",
-"u": "https://www.aitimes.com/news/articleView.html?idxno=218935",
-"s": "AI타임스"
-}
-],
-"cat": "ai",
-"found": "2026-12-29T12:37"
-},
-{
-"kind": "주의 · 확인해 볼 것",
-"title": "AI가 가격을 정하면 '알고리즘 담합'이 될 수 있다는 경고가 나왔어요",
-"body": "공정거래위원회가 29일 'AI 서비스 시장과 경쟁' 정책보고서를 발간하고, 여러 사업자가 AI로 가격을 최적화하다 가격이 비슷해지거나 담합과 같은 결과가 날 수 있다고 짚었어요. 다만 현행법상 담합 합의나 그 추정이 있어야 규율 대상이라고 설명했어요. 스마트폰·브라우저 AI 선탑재와 자사 우선 추천이 소비자 선택권을 제한할 수 있다는 지적도 담았어요.",
-"idea": "가격 추천이나 상품 추천 기능을 만든다면 어떤 데이터를 쓰고 왜 그 가격이 나왔는지 설명하는 화면을 넣어 볼 수 있어요.",
-"warn": [],
-"full": true,
-"links": [
-{
-"t": "AI로 가격 정하는 기업들…공정위 \"알고리즘 담합 우려\"",
-"u": "https://www.yna.co.kr/view/AKR20261229079600002",
-"s": "연합뉴스 경제"
-}
-],
-"cat": "econ",
-"found": "2026-12-29T12:37"
-},
-{
-"kind": "돈 · 사업 전망",
-"title": "오픈AI가 내년 광고 수익으로 무료 챗GPT 사용자 비용을 충당할 것으로 보여요",
-"body": "파이낸셜타임스가 회사 계획에 정통한 소식통을 인용해, 오픈AI가 2027년에는 전 세계 무료 사용자 이용 비용을 광고 수익으로 모두 충당하는 단계에 도달할 것으로 예상한다고 전했어요. 한때 샘 알트먼 CEO가 '최후의 수단'이라고 했던 광고가 무료 AI의 핵심 수익원으로 떠오르는 흐름이에요. 회사가 공식 발표한 내용이 아니라 보도된 전망이에요.",
-"idea": "무료 AI 서비스에 광고가 붙는 흐름을 다룬 글감으로, 광고가 답변에 섞일 때 사용자가 어떻게 구분할지 정리해 볼 수 있어요.",
-"warn": [],
-"full": false,
-"links": [
-{
-"t": "오픈AI, 내년 광고 수익으로 무료 사용자 전체 비용 충당 전망",
-"u": "https://www.aitimes.com/news/articleView.html?idxno=218952",
-"s": "AI타임스"
-}
-],
-"cat": "ai",
-"found": "2026-12-29T12:37"
-},
-{
-"kind": "아이디어",
-"title": "힌튼이 고성능 오픈 모델 공개 금지와 출시 전 안전성 검증을 촉구했어요",
-"body": "제프리 힌튼 토론토대학교 명예교수가 미국 ABC '디스 위크'에 나와 더 강력한 최신 모델의 가중치 공개를 금지해야 한다고 말했어요. 내년에 체르노빌 원전 사고에 비견될 만한 대규모 AI 사고가 날 수 있다며 정부 규제를 요구했어요. 발언이지 확정된 제도는 아니에요.",
-"idea": "오픈 모델을 쓰는 개발자 입장에서 모델 가중치 공개 규제가 현실화되면 무엇이 달라지는지 정리한 글을 써 볼 수 있어요.",
-"warn": [],
-"full": false,
-"links": [
-{
-"t": "힌튼, 고성능 오픈 모델 금지 촉구...\"내년 AI판 체르노빌 위험\"",
-"u": "https://www.aitimes.com/news/articleView.html?idxno=218961",
-"s": "AI타임스"
-}
-],
-"cat": "ai",
-"found": "2026-12-29T12:37"
-},
-{
-"kind": "바뀌는 제도 · 2027년 3월부터",
-"title": "내년 3월부터 보험사가 상급종합병원 진단에 의료자문하기 어려워져요",
-"body": "금융감독원이 29일 의료자문 표준내부통제기준 개정을 밝혔고, 2027년 3월부터 상급종합병원 진단 등에 대한 의료자문은 원칙적으로 제한돼요. 자체 의료자문 때도 복수 의료기관을 소비자에게 제시하고 협의해 자문기관을 정해야 하며, 표준 질의서·회신서 사용이 의무화돼요. 소비자가 요청하면 의료자문 결과 원문도 제공해야 해요.",
-"idea": "보험금 청구 과정에서 자문 질의 내용과 결과 원문을 요구하는 절차를 정리한 안내 글을 써 볼 수 있어요.",
-"warn": [],
-"full": true,
-"links": [
-{
-"t": "내년 3월부터 보험사 상급종합병원 진단 의료자문 제한된다",
-"u": "https://www.yna.co.kr/view/AKR20261229068100002",
-"s": "연합뉴스 경제"
-}
-],
-"cat": "econ",
-"found": "2026-12-29T12:37"
-},
-{
-"kind": "혜택 · 1월 18일 마감",
-"title": "청년도전성장 지원사업에 참여할 지방정부를 1월 18일까지 모집해요",
-"body": "고용노동부가 구직단념·미취업 청년 6만7천명을 지원하는 청년도전성장 지원사업을 수행할 지방정부를 2027년 1월 18일까지 공모해요. 청년은 도전유형 단기 50만원부터 장기 최대 350만원까지 참여수당과 인센티브를 받을 수 있어요. 비수도권과 인구감소지역의 지방비 매칭 비율은 20%에서 10%로 낮아져요.",
-"idea": "거주 지역 지자체가 이 사업에 신청했는지 확인하고, 내가 받을 수 있는 유형과 금액을 미리 계산해 두세요.",
-"warn": [],
-"full": true,
-"links": [
-{
-"t": "'청년도전성장 지원사업' 지방정부 모집…최대 350만원 지원",
-"u": "https://www.yna.co.kr/view/AKR20261229075900530",
-"s": "연합뉴스 경제"
-}
-],
-"cat": "econ",
-"found": "2026-12-29T12:37"
-},
-{
-"kind": "혜택 · 새해 서비스",
-"title": "숨은 국세 환급금을 쓰던 은행 앱에서 조회하고, 정부 혜택은 자동 신청돼요",
-"body": "행정안전부가 29일 국세 미수령 환급금 조회, 연말정산 개인별 맞춤 안내, 정부24 혜택알리미 자동 신청을 '새해 알뜰혜택 서비스'로 선정했어요. 국세 환급금은 홈택스뿐 아니라 KB스타뱅킹, i-ONE Bank, 신한SOL뱅크, 우리WON뱅킹, 네이버페이에서도 조회되고, 2027년 3월부터는 지방세 환급금도 민간 앱에서 볼 수 있어요. 혜택알리미 자동 신청은 임신·출산·다자녀 등 5개 분야 지방정부 혜택 19개로 시범 운영 중이에요.",
-"idea": "내가 쓰는 은행 앱에서 환급금 조회 메뉴를 직접 찾아보고, 정부24 혜택알리미 자동 신청 동의 여부를 확인해 두세요.",
-"warn": [],
-"full": true,
-"links": [
-{
-"t": "숨은 환급금 찾고 출산지원금 자동신청…새해 알뜰혜택 받아볼까",
-"u": "https://www.mk.co.kr/news/politics/12244923",
-"s": "매일경제 경제"
-}
-],
-"cat": "econ",
-"found": "2026-12-29T12:37"
-},
-{
-"kind": "주의 · 확인해 볼 것",
-"title": "카카오클라우드 관리자 계정이 탈취돼 개인정보와 인증키가 유출된 정황이 나왔어요",
-"body": "카카오엔터프라이즈가 12월 24일 오후 8시 16분경 외부 접근으로 카카오클라우드 관리자 계정이 탈취된 정황을 확인했어요. 이메일 주소, 사용자명, 비밀번호가 유출됐고 일부 비밀번호는 해독된 정황도 있으며, 액세스 키와 시크릿 등 인증정보도 유출된 정황이 있어 교체를 진행 중이에요. 카카오클라우드를 쓰고 있다면 비밀번호와 액세스 키를 바꾸고 접근 로그를 확인해 보세요.",
-"idea": "카카오클라우드를 쓰는 프로젝트가 있다면 오늘 액세스 키 교체와 접근 로그 점검을 바로 하세요.",
-"warn": [],
-"full": false,
-"links": [
-{
-"t": "카카오클라우드, 관리자 계정 탈취로 개인정보 유출 - 액세스 키 등 인증정보도 유출 정황",
-"u": "https://news.hada.io/topic?id=39913&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-"s": "GeekNews"
-},
-{
-"t": "카카오클라우드 해킹…개인정보 유출, 관리자 계정 탈취·인증키 유출 정황",
-"u": "https://www.dailysecu.com/news/articleView.html?idxno=210575",
-"s": "데일리시큐"
-}
-],
-"cat": "tool",
-"found": "2026-12-29T12:37"
-},
-{
-"kind": "주의 · 확인해 볼 것",
-"title": "국정원이 2027년 '자율해킹 AI' 확산과 연쇄 피해를 경고했어요",
-"body": "국가정보원이 '2026년 사이버위협 평가 및 2027년 5대 위협 전망'을 발표하고, 2027년에는 자율해킹 AI 확산과 국가배후 해킹조직의 첩보전 심화, AI 서비스 취약점을 노린 연쇄 공격으로 피해가 커질 수 있다고 전망했어요. 공공과 민간 모두 피해가 확대될 수 있다고 봤어요.",
-"idea": "내 서비스가 쓰는 AI API와 외부 도구의 접근 권한을 최소화하고, 키 교체 주기를 정해 두는 점검을 해 보세요.",
-"warn": [],
-"full": false,
-"links": [
-{
-"t": "국정원, 2027년 5대 사이버위협 전망…‘자율해킹 AI’ 확산·대규모 연쇄 피해 경고",
-"u": "https://www.dailysecu.com/news/articleView.html?idxno=210580",
-"s": "데일리시큐"
-}
-],
-"cat": "security",
-"found": "2026-12-29T12:37"
 }
 ],
 "topics": [
 {
-"title": "작은 모델의 약진",
-"body": "2.6GB Marlin-4B가 더 큰 모델을 앞서고, 4GB GPU에서 큰 모델을 돌린 사례까지 나와요. 적은 자원으로 성능을 내는 흐름이 이어져요.",
+"title": "작은 모델의 재발견",
+"body": "수십억 파라미터 대신 작은 모델로 특정 문제를 푸는 사례가 늘고 있어요. 직접 훈련하는 프레임워크부터 브라우저에서 도는 초소형 모델까지 나옵니다.",
 "links": [
 {
-"t": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-"u": "https://github.com/simeronAI/marlin",
+"t": "작고 별나고 손이 많이 가는 언어 모델을 처음부터 만들기",
+"u": "https://news.hada.io/topic?id=39967&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+"s": "GeekNews"
+},
+{
+"t": "Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser",
+"u": "https://omalled.com/projects/apps/uncraq/",
+"s": "해커뉴스 직접 만든 것"
+},
+{
+"t": "ZONOS3-Small - 여러 사람의 대화와 감정, 주변 소리까지 이해하고 생성하는 오디오 모델",
+"u": "https://news.hada.io/topic?id=39971&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+"s": "GeekNews"
+}
+]
+},
+{
+"title": "AI 보안 사고 잇따라",
+"body": "구글 제미나이 모델 코드 유출에 이어 AI를 악용한 은행 해킹까지, AI가 공격 대상이자 수단이 되는 사례가 이어지고 있어요.",
+"links": [
+{
+"t": "구글, 해킹으로 제미나이 2종 코드 유출...'가중치' 탈취 여부 미공개",
+"u": "https://www.aitimes.com/news/articleView.html?idxno=218989",
+"s": "AI타임스"
+},
+{
+"t": "구글, 성탄절 해킹에 '제미나이 4' 코드 털렸다",
+"u": "https://www.hankyung.com/article/202612300056i",
+"s": "한국경제 IT"
+},
+{
+"t": "구글 뚫렸다…해커에 차세대 AI ‘제미나이4’ 코드 도난",
+"u": "https://www.mk.co.kr/news/it/12245656",
+"s": "매일경제 경제"
+}
+]
+},
+{
+"title": "브라우저만으로 되는 일",
+"body": "설치 없이 브라우저에서 원격 제어를 하거나, 윈도우 3.1을 웹어셈블리로 돌리는 등 앱 없이 쓰는 도구가 늘고 있어요.",
+"links": [
+{
+"t": "TailRemote - 별도 앱 설치 없이 브라우저로 접속하는 0.5MB 원격 데스크톱",
+"u": "https://news.hada.io/topic?id=39968&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+"s": "GeekNews"
+},
+{
+"t": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+"u": "https://john-leitch.github.io/win31.html",
 "s": "해커뉴스 첫 화면"
 },
 {
-"t": "2.6 GB Marlin-4B, 6개 평가 평균에서 Gemma 3 12B를 앞서",
-"u": "https://news.hada.io/topic?id=39958&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-"s": "GeekNews"
-},
-{
-"t": "Show HN: Running Qwen4-35B-A3B without quantization on a 4GB laptop GPU",
-"u": "https://github.com/AmaLS367/AmaFloat",
+"t": "Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser",
+"u": "https://omalled.com/projects/apps/uncraq/",
 "s": "해커뉴스 직접 만든 것"
 }
 ]
 },
 {
-"title": "AI 코드 리뷰 도구",
-"body": "AI를 쓰는 팀의 리뷰 병목을 멀티모달 리뷰로 풀겠다는 직접 만든 도구가 화제예요.",
+"title": "AI와 개발자의 관계",
+"body": "AI가 코드를 대신 쓰면서 개발자의 판단력과 교섭력이 어떻게 바뀌는지를 두고 여러 이야기가 나오고 있어요.",
 "links": [
 {
-"t": "Show HN: Chorus Review – multimodal review to solve the code review bottleneck",
-"u": "https://buildwithchorus.com/review",
-"s": "해커뉴스 직접 만든 것"
-}
-]
-},
-{
-"title": "AI 학습에 쓰이는 내 정보",
-"body": "플레이스테이션이 개인정보를 AI 학습에 쓸 수 있게 방침을 바꿨는데, 따로 거부하는 설정은 없어요.",
-"links": [
-{
-"t": "플레이스테이션, 개인정보 이용 목적에 AI 학습 추가… 거부 설정은 없어",
-"u": "https://news.hada.io/topic?id=39943&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-"s": "GeekNews"
-}
-]
-},
-{
-"title": "텍스트 파일로 일 관리",
-"body": "Jira 대신 텍스트 파일 하나로 2년간 업무를 관리한 방법과 생산성 팁이 공유됐어요.",
-"links": [
-{
-"t": "텍스트 파일 하나로 2년간 업무를 관리한 방법",
-"u": "https://news.hada.io/topic?id=39952&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+"t": "바이브 코딩으로 만든 프로젝트는 오픈소스라도 믿지 말라",
+"u": "https://news.hada.io/topic?id=39962&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
 "s": "GeekNews"
 },
 {
-"t": "16년 넘게 실험하며 익힌 생산성 팁 21가지",
-"u": "https://news.hada.io/topic?id=39955&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+"t": "개발자들은 왜 일자리를 잃을 생각에 신이 났을까?",
+"u": "https://news.hada.io/topic?id=39970&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
 "s": "GeekNews"
 },
 {
-"t": "좋은 테크 리드의 조건 - 우리 팀은 매달 나에게 덜 의존하고 있는가?",
-"u": "https://news.hada.io/topic?id=39951&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-"s": "GeekNews"
+"t": "AI 가르치던 인간이 오히려 걸림돌?…딥시크 연구원의 경고",
+"u": "https://www.hankyung.com/article/2026122995367",
+"s": "한국경제 IT"
 }
 ]
 }
 ],
-"next": 1834,
+"next": 1956,
 "tokens": {
-"2026-12-30": 16034
+"2026-12-30": 55723
 },
-"rest": {
-"한국경제 IT": "2026-12-30T09:43",
-"한국경제 경제": "2026-12-30T09:43",
-"한국경제 부동산": "2026-12-30T09:43"
-},
+"rest": {},
 "error": "",
-"wrote": "2026-12-30T05:44",
-"at": "2026-12-30T05:44",
+"wrote": "2026-12-30T10:51",
+"at": "2026-12-30T10:51",
 "report": [
 {
 "name": "OpenAI",
@@ -18646,20 +19867,20 @@
 {
 "name": "한국경제 IT",
 "cat": "tool",
-"n": 0,
-"err": "읽지 못함 (403)"
+"n": 50,
+"err": ""
 },
 {
 "name": "한국경제 경제",
 "cat": "econ",
-"n": 0,
-"err": "읽지 못함 (403)"
+"n": 50,
+"err": ""
 },
 {
 "name": "한국경제 부동산",
 "cat": "estate",
-"n": 0,
-"err": "읽지 못함 (403)"
+"n": 50,
+"err": ""
 },
 {
 "name": "매일경제 경제",
@@ -18676,14 +19897,14 @@
 {
 "name": "고용노동부 정책자료",
 "cat": "policy",
-"n": 0,
-"err": "사이트 규칙에서 막아 둠"
+"n": 10,
+"err": ""
 },
 {
 "name": "고용노동부 입법·행정예고",
 "cat": "policy",
-"n": 0,
-"err": "사이트 규칙에서 막아 둠"
+"n": 10,
+"err": ""
 },
 {
 "name": "데일리시큐",
